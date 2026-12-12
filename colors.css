@@ -1,0 +1,53 @@
+/* ໂທນສີລູກກວາດ */
+:root{--bg:#ffe3ef;--blush:#e3f4ff;--ink:#4a2158;--berry:#d6336c;--card:#fff}
+body{background:linear-gradient(160deg,#ffe3ef,#fff3c4 35%,#d9fbe8 65%,#e3f4ff) fixed}
+.name,h1{color:var(--berry)}
+#music{background:#fff1a8;color:#4a2158;border:2px solid #ffb52e}
+.safe{background:linear-gradient(135deg,#d9c7ff,#ffc6e0);border-color:#a77bf3;box-shadow:8px 10px 0 #6fd3e8}
+
+/* ປຸ່ມຕົວເລກຫຼາຍສີ */
+.keys button:not(.ok){color:#4a2158}
+.keys button:not(.ok):nth-child(4n+1){background:#ffd1e3;border-color:#ff6fa5}
+.keys button:not(.ok):nth-child(4n+2){background:#fff1a8;border-color:#ffb52e}
+.keys button:not(.ok):nth-child(4n+3){background:#c8f5dc;border-color:#3ec98a}
+.keys button:not(.ok):nth-child(4n){background:#cdeaff;border-color:#4aaef0}
+.keys .ok{background:#d6336c;color:#fff}
+.main{background:linear-gradient(90deg,#d6336c,#8b4fd9);color:#fff;box-shadow:0 5px 0 #ffb52e}
+
+/* ເຄັກ */
+svg [fill="#f6d6df"]{fill:#b8e8ff}
+svg [fill="#f5bfd1"]{fill:#ffe27a}
+svg [fill="#e987aa"]{fill:#ff7fb0}
+svg [fill="#ffe0eb"]{fill:#ffc2dc}
+svg g[fill="#d94f83"]{fill:#ef3e63}
+svg [fill="#f58ab0"]{fill:#ff8aa0}
+svg [fill="#bd557b"]{fill:#35b877}
+#deco>circle:nth-of-type(4n+1){fill:#fff6b0}
+#deco>circle:nth-of-type(4n+2){fill:#c8f5dc}
+#deco>circle:nth-of-type(4n+3){fill:#cdeaff}
+#deco>circle:nth-of-type(4n){fill:#e3d4ff}
+.candle:nth-child(1) rect{stroke:#ff4f8b}
+.candle:nth-child(2) rect{stroke:#3aa8f0}
+.candle:nth-child(3) rect{stroke:#2fbf7f}
+.candle:nth-child(4) rect{stroke:#9b6cf0}
+
+/* ຮູບ, ຈົດໝາຍ, ຫົວໃຈ */
+figure:nth-of-type(1){background:#ffd1e3}
+figure:nth-of-type(2){background:#cdeaff}
+.letter{border:4px dashed #ff6fa5}
+.heart:nth-of-type(4n+1){color:#ff4f8b}
+.heart:nth-of-type(4n+2){color:#ffb52e}
+.heart:nth-of-type(4n+3){color:#3aa8f0}
+.heart:nth-of-type(4n){color:#9b6cf0}
+
+/* ໂໝດມືດ */
+@media(prefers-color-scheme:dark){
+:root{--ink:#fff2fb;--berry:#ff8fc0;--card:#432a5c}
+body{background:linear-gradient(160deg,#4a1f48,#35235c 50%,#123f52) fixed}
+}
+/* ຮູບລຽງຊ້າຍ-ຂວາ, ຂໍ້ຄວາມຢູ່ລຸ່ມ */
+main:has(#end.on){max-width:720px}
+#end.on{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+#end>h1,#end>.letter,#end>.main{grid-column:1/-1}
+#end figure{margin:8px 0}
+#end figure img{aspect-ratio:3/4;object-fit:cover}
